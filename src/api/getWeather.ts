@@ -1,4 +1,4 @@
-const key='add32c8acfc2bbad9007d152b4dfa59c'
+const key='--API KEY HERE--'
 export async function getWeather(city:string) {
     const response= await fetch(
          `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${key}&units=metric`
